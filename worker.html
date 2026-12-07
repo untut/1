@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebLab — Web Worker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <header class="header">
+  <a href="index.html" class="logo">
+    <span class="logoIcon">✧*｡</span>
+    WebLab
+  </a>
+
+  <nav class="actions">
+    <button class="button" id="historyBack" title="Назад">
+      ← Назад
+    </button>
+
+    <button class="button" id="historyForward" title="Вперёд">
+      Вперёд →
+    </button>
+  </nav>
+</header>
+
+  <main class="main">
+    <section class="welcome">
+      <h1>Вычисления в фоне <span></span></h1>
+
+    </section>
+
+    <section class="section">
+
+      <div class="card">
+        <p class="description">
+          Введите число
+        </p>
+
+        <div class="workerForm">
+          <input
+            type="number"
+            id="workerInput"
+            min="1"
+            max="100000000"
+            placeholder="Введите число"
+          >
+
+          <button class="button" id="workerButton">
+            Запустить вычисление
+          </button>
+        </div>
+
+        <p class="status" id="workerStatus">
+          Ожидание запуска
+        </p>
+
+        <div class="result">
+          <h3>Результат:</h3>
+          <p id="workerResult">Пока нет результатов</p>
+        </div>
+
+
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

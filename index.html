@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebLab — браузерные технологии</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header class="header">
+  <a href="index.html" class="logo">
+    <span class="logoIcon">✧*｡</span>
+    WebLab
+  </a>
+
+  <nav class="actions">
+    <button class="button" id="historyBack" title="Назад">
+      ← Назад
+    </button>
+
+    <button class="button" id="historyForward" title="Вперёд">
+      Вперёд →
+    </button>
+  </nav>
+</header>
+
+  <main class="main" id="home">
+
+    <section class="welcome">
+
+      <p class="eyebrow">
+        WELCOME TO WEBLAB
+      </p>
+    </section>
+    <section class="navigationSection">
+      <div class="navigationGrid">
+        <!-- Canvas -->
+        <a href="canvas.html" class="navigationCard">
+          <div class="navigationIcon canvasIcon">
+            🎨
+          </div>
+
+          <span class="cardNumber">01</span>
+
+          <h3>Canvas и анимация</h3>
+
+          <div class="cardFooter">
+            <span>Canvas API</span>
+          </div>
+        </a>
+
+        <a href="worker.html" class="navigationCard">
+          <div class="navigationIcon workerIcon">
+            ⚙️
+          </div>
+
+          <span class="cardNumber">02 </span>
+
+          <h3>Web Workers</h3>
+
+
+          <div class="cardFooter">
+            <span>Background tasks</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+<script src="script.js"></script>
+</body>
+</html>

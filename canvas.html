@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WebLab — мини-пинг-понг</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <a href="index.html" class="logo">
+      <span class="logoIcon">✧*｡</span>
+      WebLab
+    </a>
+
+    <nav class="actions">
+      <button class="button" id="historyBack">← Назад</button>
+      <button class="button" id="historyForward">Вперёд →</button>
+    </nav>
+  </header>
+
+  <main class="main">
+
+    <section class="welcome">
+      <h1>Поймай шарик <span></span></h1>
+  
+    </section>
+
+    <section class="section">
+
+
+      <div class="card">
+
+        <div class="gameInfo">
+          <span>Счёт</span>
+          <strong id="gameScore">0</strong>
+        </div>
+
+        <canvas id="canvasArea"></canvas>
+
+        <div class="buttonGroup">
+          <button class="button" id="gameStartButton">
+            Начать игру
+          </button>
+
+          <button class="button" id="gameRestartButton">
+            Перезапустить
+          </button>
+        </div>
+
+        <p class="status" id="canvasStatus">
+          Нажми «Начать игру»
+        </p>
+
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
